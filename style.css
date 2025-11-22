@@ -395,7 +395,7 @@ p.carToplam {
 }
 
 
-@media  (min-width: 375px) and (max-width: 850px){
+@media  (min-width: 320px) and (max-width: 850px){
   .parent {
     width: 300px;
   }
@@ -487,4 +487,5 @@ p.carToplam {
           width: 250px;
             margin: 5px 30px;
     }
+
 }
